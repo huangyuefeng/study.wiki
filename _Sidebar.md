@@ -1,1 +1,1 @@
-Sidebar
+点击DIMISS取消广告框
