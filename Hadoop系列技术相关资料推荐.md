@@ -22,3 +22,13 @@ Cutting是Hadoop之父，White是Committer，这两位，一神一牛，
 
 其实对于Hadoop体系内的各项技术，如果深入研究，还各有一系列的专著。
 本次仅就综述型书籍，先推荐两本，供大家参考。
+
+至于Hadoop原生的材料，其社区、源码和文档是最关键的第一手信息，
+如http://hadoop.apache.org/docs/，就是Hadoop的文档。
+
+而其社区首页，http://hadoop.apache.org/，里面也提及了，Hive和HBase等社区。
+至于Kafka和Flume，都是Apache顶级项目，查看如下链接，
+
+到http://kafka.apache.org/和http://flume.apache.org/，
+你会发现顶级项目的网址样式是一样的。
+Enjoy it ~ 
