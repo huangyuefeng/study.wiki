@@ -1,5 +1,5 @@
-这里提到的Hadoop生态，主要指的是Flume，Kafka、Hive和HBase、HDFS和Yarn。
-在笔者看来，Spark已经有一套相对独立的生态。
+这里提到的Hadoop系列技术，主要指的是Flume，Kafka、Hive和HBase、HDFS和Yarn。
+在笔者看来，Spark已经有一套相对独立的生态圈，并不在此列。
 
 毫无疑问的，HDFS和Yarn是这个体系的核心引擎，
 也许大部分的工作不需要修改核心，但是，大量的故障排查，需要查看相关日志。
