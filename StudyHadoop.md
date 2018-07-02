@@ -1,1 +1,1 @@
-* [Hadoop生态技术相关资料推荐](https://github.com/huangyuefeng/study/wiki/Hadoop生态技术相关资料推荐)
+* [Hadoop相关资料推荐](https://github.com/huangyuefeng/study/wiki/Hadoop系列技术相关资料推荐)
