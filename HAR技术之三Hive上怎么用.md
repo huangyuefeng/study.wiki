@@ -28,3 +28,16 @@ har.partfile.size 控制需要归档文件的大小，使用了这个参数后�
 hive中使用归档时需要注意，归档的分区不能够INSERT OVERWRITE，必须先unarchive，若是同时有两个操作尝试归档同样的分区，可能会发生异常（需要实现并发支持）。
 
 [refer](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Archiving)
+
+记录笔者遇到的糟心问题，
+
+上述的方法，只适用于内部表，那么，外部表怎么办？
+
+两条路，一条是alter时候，指定har://开头的url。
+这时候har文件就自己去生成，容易遇到权限问题。
+
+特别是hive开了sentry的情况。
+
+另一条，直接把该表改为内部表，完成存档后，再改为外部表。
+
+`alter table table_name set TBLPROPERTIES('EXTERNAL'='TRUE');//内部表转外部表`
