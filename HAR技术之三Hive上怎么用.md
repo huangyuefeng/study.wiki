@@ -3,7 +3,9 @@
 首先启动beeline或hive，设置
 
 `set hive.archive.enabled= true;`
+
 `set hive.archive.har.parentdir.settable= true;`
+
 `set har.partfile.size=1099511627776;`
 
 hive.archive.enabled用来控制归档是否可用，
