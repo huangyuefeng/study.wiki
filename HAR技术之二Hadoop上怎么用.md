@@ -55,5 +55,8 @@ HAR自身属于文件系统层，使用HAR开头的的URI，支持所有的fs sh
 记录笔者遇到的糟心问题，因为集群配置了多个namenode，所以用域名mm-idc来指向namenode集群。
 可是，在`har://scheme-hostname:port/archivepath/fileinarchive`里，把mm错误认为是scheme了。
 
+报错，
+`ls: No FileSystem for scheme: mm`
+
 怎么办？很简单，显式填写scheme为hdfs即可。如
 `har://hdfs-mm-idc/archivepath/fileinarchive`
