@@ -47,4 +47,3 @@ har:///user/zoo/foo.har/hadoop/dir2`
 在mapreduce中使用har是非常容易的，只需要指定不同的输入文件系统而不是默认的文件系统，比如hdfs或其他，如果你有一个har存储在hdfs上/user/zoo/foo.har，若是想使用这个档案作为mr的输入，只需要指定输入路径为 har:///user/zoo/foo.har。
 
 
-
