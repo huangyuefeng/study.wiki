@@ -21,3 +21,30 @@ _index文件包含归档文件的名称和部分文件中的位置。
 
 `hadoop archive -archiveName zoo.har -p /foo/bar /outputdir`
 
+* How to Look Up Files in Archives
+
+HAR自身属于文件系统层，使用HAR开头的的URI，支持所有的fs shell命令，需要注意的是档案是不可变的，不能够被删除，重命名和创建。HAR的URI格式如下所示：
+
+`har://scheme-hostname:port/archivepath/fileinarchive`
+
+若是没有提供scheme-hostname，它会使用默认的文件系统。这种情况下URI是这种形式：
+
+`har:///archivepath/fileinarchive`
+
+既然支持fs shell，那么
+
+`hadoop dfs -ls har:///user/zoo/foo.har
+
+har:///user/zoo/foo.har/hadoop/dir1
+har:///user/zoo/foo.har/hadoop/dir2`
+
+* How to Unarchive an Archive
+
+`hdfs dfs -cp har:///user/zoo/foo.har/dir1 hdfs:/user/zoo/newdir`
+
+* Hadoop Archives and MapReduce
+
+在mapreduce中使用har是非常容易的，只需要指定不同的输入文件系统而不是默认的文件系统，比如hdfs或其他，如果你有一个har存储在hdfs上/user/zoo/foo.har，若是想使用这个档案作为mr的输入，只需要指定输入路径为 har:///user/zoo/foo.har。
+
+
+
