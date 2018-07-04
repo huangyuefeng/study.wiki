@@ -35,8 +35,9 @@ HAR自身属于文件系统层，使用HAR开头的的URI，支持所有的fs sh
 
 `hadoop dfs -ls har:///user/zoo/foo.har`
 
-应答
+
 `har:///user/zoo/foo.har/hadoop/dir1`
+
 `har:///user/zoo/foo.har/hadoop/dir2`
 
 
