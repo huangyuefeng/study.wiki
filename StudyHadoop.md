@@ -5,3 +5,5 @@
 * [HAR技术之二](https://github.com/huangyuefeng/study/wiki/HAR%E6%8A%80%E6%9C%AF%E4%B9%8B%E4%BA%8CHadoop%E4%B8%8A%E6%80%8E%E4%B9%88%E7%94%A8)
 
 * [HAR技术之三Hive上怎么用](https://github.com/huangyuefeng/study/wiki/HAR%E6%8A%80%E6%9C%AF%E4%B9%8B%E4%B8%89Hive%E4%B8%8A%E6%80%8E%E4%B9%88%E7%94%A8)
+
+* [Hive LateralView解析](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+LateralView)
