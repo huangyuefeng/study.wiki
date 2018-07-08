@@ -40,6 +40,6 @@ hive中使用归档时需要注意，归档的分区不能够INSERT OVERWRITE，
 
 另一条，直接把该表改为内部表，完成存档后，再改为外部表。
 
-`alter table table_name set TBLPROPERTIES('EXTERNAL'='TRUE');//内部表转外部表`
+`alter table table_name set TBLPROPERTIES('EXTERNAL'='TRUE');//内部表转外部表
 
-`alter table table_name set TBLPROPERTIES('EXTERNAL'='FALSE');//外部表转内部表`
+`alter table table_name set TBLPROPERTIES('EXTERNAL'='FALSE');//外部表转内部表
