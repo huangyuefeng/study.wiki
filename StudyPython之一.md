@@ -1,4 +1,16 @@
-童靴，当我们玩python，首先，我们需要的是pip。这是python世界的钥匙，任何模块都可以用它来install。
+童靴，当我们玩python，
+
+首先，我们得有python，主流版本是2.7和3.x。而centos 6.x自带的一般是2.6。差评。
+
+`python -V`可以看到版本号。
+
+下面我们来更新python版本到2.7，注意，不要更新到3.x，两大版本还是有很多不兼容的。
+
+`wget http://python.org/ftp/python/2.7.4/Python-2.7.4.tgz --no-check-certificate`
+
+
+
+其次，我们需要的是pip。这是python世界的钥匙，任何模块都可以用它来install。
 
 赶紧来安装一个吧
 
