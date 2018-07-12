@@ -11,3 +11,7 @@ EPEL(http://fedoraproject.org/wiki/EPEL) 是由 Fedora 社区打造，为 RHEL �
 
 然后再安装pip
 `sudo yum -y install python-pip`
+
+接下来安装些用得上的模块
+
+`sudo pip install fake-factory`
