@@ -11,9 +11,13 @@
 然后用编译的方式，产生2.7的python
 
 `tar -xvf Python-2.7.4.tgz`
+
 `cd Python-2.7.4`
+
 `./configure --prefix=/usr/local/python2.7`
+
 `make`
+
 `sudo make install`
 
 
