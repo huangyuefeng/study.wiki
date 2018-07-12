@@ -28,7 +28,8 @@
 
 * 修改yum配置（否则yum无法正常运行）
 `sudo vim /usr/bin/yum`
-将第一行的#!/usr/bin/python修改为系统原有的python版本地址#!/usr/bin/python2.6
+将第一行的#!/usr/bin/python修改为系统原有的python版本地址#!/usr/bin/python2.6.
+
 至此CentOS6.3系统Python已成功升级至2.7.4版本。
 
 其次，我们需要的是pip。这是python世界的钥匙，任何模块都可以用它来install。
