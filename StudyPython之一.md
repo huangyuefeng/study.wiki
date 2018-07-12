@@ -8,6 +8,13 @@
 
 `wget http://python.org/ftp/python/2.7.4/Python-2.7.4.tgz --no-check-certificate`
 
+然后用编译的方式，产生2.7的python
+
+`tar -xvf Python-2.7.4.tgz`
+`cd Python-2.7.4`
+`./configure --prefix=/usr/local/python2.7`
+`make`
+`sudo make install`
 
 
 其次，我们需要的是pip。这是python世界的钥匙，任何模块都可以用它来install。
