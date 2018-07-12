@@ -23,6 +23,7 @@
 * 创建链接来使系统默认python变为python2.7
 
 `sudo mv /usr/bin/python /usr/bin/python.old`
+
 `sudo ln -s /usr/local/python2.7/bin/python2.7 /usr/bin/python`
 
 * 修改yum配置（否则yum无法正常运行）
