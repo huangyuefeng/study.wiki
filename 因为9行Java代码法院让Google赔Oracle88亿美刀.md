@@ -3,6 +3,7 @@
 * 代码说话
 
 ![争议代码](https://github.com/huangyuefeng/study/blob/master/pic/JavaCodeFromSDKtoAndriod.jpg)
+上述代码缺了一个{，完整文本如[连接](https://github.com/huangyuefeng/study/blob/master/article_code/JoshuaBloch/JoshuaBloch.java)
 
 同样的9行代码，都是Joshua Bloch 写的。
 
