@@ -3,9 +3,10 @@
 ![争议代码](https://github.com/huangyuefeng/study/blob/master/pic/JavaCodeFromSDKtoAndriod.jpg)
 
 同样的9行代码，都是Joshua Bloch 写的。
+
 ![JoshuaBloch先生，科技届的梅长苏](https://github.com/huangyuefeng/study/blob/master/pic/JoshuaBloch.jpg)
 
-![该童靴百科](https://baike.baidu.com/item/Josh%20Bloch/4419184?fr=aladdin)
+[该童靴百科](https://baike.baidu.com/item/Josh%20Bloch/4419184?fr=aladdin)
 
 案件和Java以及Android系统有关，问题在于Android的Dalvik虚拟机基于甲骨文的Java虚拟机JVM。所使用的API也非常相似，而且这种相似是谷歌有意为之，这样做可以让海量的Java程序员很容易的就转型成为Android程序员，并为他们新的移动操作系统开发应用。但谷歌并不想为了他们Android系统花重金从甲骨文购买JVM的授权。所以，甲骨文就掀起了法律战。
 
