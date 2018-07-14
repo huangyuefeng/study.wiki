@@ -1,4 +1,4 @@
-Guido van Rossum三十来年Python路，一朝退出为哪版
+# Guido van Rossum，三十来年Python路，君王退位为哪般？
 
 Guido van Rossum这样一个荷兰名字，相信大家并不是很熟悉，但是，他有另一个全球享誉的桂冠：Python之父。
 
@@ -12,7 +12,7 @@ Guido青年成名，27岁就已经发明了Python，之后一直推广和开发P
 
 就在昨天（180713），蟒爹一份公开邮件让Python圈炸开锅了。
 
-[GuidoQuitMAIL](https://mail.python.org/pipermail/python-committers/2018-July/005664.html)
+[Guido君王退位邮件](https://mail.python.org/pipermail/python-committers/2018-July/005664.html)
 
 因为他宣布退出Python决策层PEP（Python提升提案），并宣布卸任BDFL（Python之王）。
 
@@ -22,7 +22,7 @@ Guido青年成名，27岁就已经发明了Python，之后一直推广和开发P
 
 这段代码被叫做PEP-572，是Chris Angelico和Tim Peters提出的提案，旨在用更简练的语言表达同样的逻辑。
 
-[PEP-572](https://www.python.org/dev/peps/pep-0572/#relative-precedence-of)
+[PEP-572连接](https://www.python.org/dev/peps/pep-0572/#relative-precedence-of)
 
 说白了，就是语法糖，给用Python的人，发个语法上的糖果。把下面老的写法，升级成新的写法。
 
@@ -49,7 +49,7 @@ NO NO NO，我们现在说的是Python，这样做只会得到一个语法错误
 
 现在问题来了，社区里有不同的声音，说这种语法糖让Python语义是越来越复杂了。
 
-[SomeSaidNo](https://www.zhihu.com/question/274823057/answer/377073212)
+[反对者声音](https://www.zhihu.com/question/274823057/answer/377073212)
 
 但是，Guido使用BDFL的权力，通过了PEP-572。这么细节的事情，这使得，很多人开始鄙视Guido的决定。
 
