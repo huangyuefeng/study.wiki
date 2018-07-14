@@ -20,3 +20,5 @@ Welcome to the study wiki!
 # 代码说话
 
 * [JoshuaBloch因为他的9行Java代码法院让Google赔Oracle88亿美刀](https://github.com/huangyuefeng/study/wiki/JoshuaBloch)
+
+* [GuidoVanRossum三十年Python风云录 君王退位有故事](https://github.com/huangyuefeng/study/wiki/GuidoVanRossum.md)
