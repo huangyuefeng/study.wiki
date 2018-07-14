@@ -6,6 +6,7 @@ Joshua Bloch先生，科技届的梅长苏，他的9行Java代码，导致法院
 
 * 代码说话
 
+
 ```Java
 	private static void rangeCheck(int arrayLen, int fromIndex, int toIndex) {
 		if(fromIndex > toIndex)
@@ -17,11 +18,11 @@ Joshua Bloch先生，科技届的梅长苏，他的9行Java代码，导致法院
 			throw new ArrayIndexOutOfBoundsException(toIndex);
 	}
 ```
-完整文本如[连接](https://github.com/huangyuefeng/study/blob/master/article_code/JoshuaBloch/JoshuaBloch.java)
+带行号的文本如[连接](https://github.com/huangyuefeng/study/blob/master/article_code/JoshuaBloch/JoshuaBloch.java)
 
 该代码就是在分析一个array的边界，如果要读一个array，从起始地址fromIndex到目的地址toIndex这个范围的内容，
 
-当然fromIndex不该在toIndex后面，于是有了line-2，
+当然fromIndex不该在toIndex后面，于是有了line-2（第二行），
 
 当然fromIndex不能是负数，于是有了line-5，
 
