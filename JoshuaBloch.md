@@ -21,11 +21,11 @@ private static void rangeCheck(int arrayLen, int fromIndex, int toIndex) {
 
 该代码就是在分析一个array的边界，如果要读一个array，从起始地址fromIndex到目的地址toIndex这个范围的内容，
 
-当然起始地址在目的地址后面，于是有了line-2，
+当然fromIndex不该在toIndex后面，于是有了line-2，
 
-当然起始地址不能是负数，于是有了line-5，
+当然fromIndex不能是负数，于是有了line-5，
 
-当然起始地址不能大于整个array的长度arrayLen，于是有了line-7，
+当然fromIndex不能大于整个array的长度arrayLen，于是有了line-7，
 
 遇到这三种情况，都throw个Exception，就这么简单的代码。
 
