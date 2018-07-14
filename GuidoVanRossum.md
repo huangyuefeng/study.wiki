@@ -4,7 +4,7 @@ Guido van Rossum这样一个荷兰名字，相信大家并不是很熟悉，但�
 
 因为Python的图标是蟒蛇，所以国内圈子又称呼他为蟒爹。
 
-![Guido](https://gss3.bdstatic.com/7Po3dSag_xI4khGkpoWK1HF6hhy/baike/c0%3Dbaike80%2C5%2C5%2C80%2C26/sign=19f428cfd909b3deffb2ec3aadd607e4/dbb44aed2e738bd4fca63d96a98b87d6267ff996.jpg)
+![Guido](https://github.com/huangyuefeng/study/blob/master/pic/GVR.jpg)
 
 至于Python这样的人工智能第一语言，就不过多介绍了。
 
