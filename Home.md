@@ -19,4 +19,4 @@ Welcome to the study wiki!
 
 # 代码说话
 
-* [因为9行Java代码法院让Google赔Oracle88亿美刀](https://github.com/huangyuefeng/study/wiki/JoshuaBloch)
+* [JoshuaBloch因为他的9行Java代码法院让Google赔Oracle88亿美刀](https://github.com/huangyuefeng/study/wiki/JoshuaBloch)
