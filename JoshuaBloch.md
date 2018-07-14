@@ -90,7 +90,7 @@ JoshuaBloch童靴，真乃科技届的梅长苏也，这9行代码比该童鞋�
 
 之前呼声很高的Python，落榜了，
 
-这导致了，
+这导致了，Python社区受到很大挫折，内部矛盾计划。
 
 Python 创始人 Guido van Rossum [GITHUB](https://github.com/gvanrossum) 昨日（20180713）在邮件列表宣布,
 
