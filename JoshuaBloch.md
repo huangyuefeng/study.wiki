@@ -6,8 +6,18 @@ Joshua Bloch先生，科技届的梅长苏，他的9行Java代码，导致法院
 
 * 代码说话
 
-![争议代码](https://github.com/huangyuefeng/study/blob/master/pic/JavaCodeFromSDKtoAndriod.jpg)
-上述代码缺了一个{，完整文本如[连接](https://github.com/huangyuefeng/study/blob/master/article_code/JoshuaBloch/JoshuaBloch.java)
+```Java
+private static void rangeCheck(int arrayLen, int fromIndex, int toIndex) {
+	if(fromIndex > toIndex)
+		throw new IllegalArgumentException("fromIndex("+ fromIndex +
+		")> toIndex("+ toIndex+")");
+	if(fromIndex < 0)
+		throw new ArrayIndexOutOfBoundsException(fromIndex);
+	if(toIndex > arrayLen)
+		throw new ArrayIndexOutOfBoundsException(toIndex);
+}
+```
+完整文本如[连接](https://github.com/huangyuefeng/study/blob/master/article_code/JoshuaBloch/JoshuaBloch.java)
 
 该代码就是在分析一个array的边界，如果要读一个array，从起始地址fromIndex到目的地址toIndex这个范围的内容，
 
@@ -70,7 +80,7 @@ JoshuaBloch童靴，真乃科技届的梅长苏也，这9行代码比该童鞋�
 
 这导致了，
 
-Python 创始人 Guido van Rossum 昨日（20180713）在邮件列表宣布,
+Python 创始人 Guido van Rossum [GITHUB](https://github.com/gvanrossum) 昨日（20180713）在邮件列表宣布,
 
 他将完全脱离Python决策层,不再领导该语言,给自己一个永久的假期。
 
