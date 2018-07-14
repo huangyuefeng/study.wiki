@@ -7,15 +7,15 @@ Joshua Bloch先生，科技届的梅长苏，他的9行Java代码，导致法院
 * 代码说话
 
 ```Java
-private static void rangeCheck(int arrayLen, int fromIndex, int toIndex) {
-	if(fromIndex > toIndex)
-		throw new IllegalArgumentException("fromIndex("+ fromIndex +
-		")> toIndex("+ toIndex+")");
-	if(fromIndex < 0)
-		throw new ArrayIndexOutOfBoundsException(fromIndex);
-	if(toIndex > arrayLen)
-		throw new ArrayIndexOutOfBoundsException(toIndex);
-}
+	private static void rangeCheck(int arrayLen, int fromIndex, int toIndex) {
+		if(fromIndex > toIndex)
+			throw new IllegalArgumentException("fromIndex("+ fromIndex +
+			")> toIndex("+ toIndex+")");
+		if(fromIndex < 0)
+			throw new ArrayIndexOutOfBoundsException(fromIndex);
+		if(toIndex > arrayLen)
+			throw new ArrayIndexOutOfBoundsException(toIndex);
+	}
 ```
 完整文本如[连接](https://github.com/huangyuefeng/study/blob/master/article_code/JoshuaBloch/JoshuaBloch.java)
 
