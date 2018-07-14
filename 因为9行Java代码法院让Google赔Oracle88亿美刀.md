@@ -15,9 +15,11 @@
 
 遇到这三种情况，都throw个Exception，就这么简单的代码。
 
-同样的9行代码，都是Joshua Bloch 写的。
+同样的9行代码，都是Joshua Bloch 写的。9行代码让谷歌赔了88亿美刀，两大巨头口水战了18年，
 
-![JoshuaBloch先生，科技届的梅长苏](https://github.com/huangyuefeng/study/blob/master/pic/JoshuaBloch.jpg)
+JoshuaBloch童靴，真乃科技届的梅长苏也，这9行代码比该童鞋的《Effective Java》巨作都传奇了。
+
+![JoshuaBloch](https://github.com/huangyuefeng/study/blob/master/pic/JoshuaBloch.jpg)
 
 [该童靴百科](https://baike.baidu.com/item/Josh%20Bloch/4419184?fr=aladdin)
 
