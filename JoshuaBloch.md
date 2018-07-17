@@ -1,4 +1,4 @@
-Joshua Bloch先生，科技届的梅长苏，他的9行Java代码，导致法院让Google赔Oracle88亿美刀。
+# Joshua Bloch先生，科技届的梅长苏，他的9行Java代码，导致法院让Google赔Oracle88亿美刀。
 
 ![JoshuaBloch](https://github.com/huangyuefeng/study/blob/master/pic/JoshuaBloch.jpg)
 
