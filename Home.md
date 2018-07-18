@@ -16,6 +16,9 @@ Welcome to the study wiki!
 
 * [Python入门](https://github.com/huangyuefeng/study/wiki/StudyPython之一)
 
+# 学习Tool
+
+* [Postman是网络时代的好邮差](https://github.com/huangyuefeng/study/wiki/Postman)
 
 # 代码说话
 
