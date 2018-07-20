@@ -1,5 +1,7 @@
 # 控制Map或Reduce的数量
 
+[src_url](https://github.com/huangyuefeng/study/wiki/MRCount)
+
 有童鞋会问，怎么让hiveQL执行不占用机器所有资源？相信从他的感觉来看，执行复杂点的HQL，其他在运行的程序会出现明显的卡顿。
 
 回顾下环境，是在PC上搭虚拟机，在虚拟机上搭建CentOS系统，在其上跑Hadoop和Hive。
