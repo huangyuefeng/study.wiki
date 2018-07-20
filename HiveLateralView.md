@@ -102,3 +102,5 @@ Outer关键字可以把不输出的UDTF的空结果，输出成NULL，防止丢�
 
 把本节用到的数据load到hive表里，
 运行对应HQL，检查对应的结果。
+
+[refer](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+LateralView)
