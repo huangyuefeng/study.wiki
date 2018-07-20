@@ -99,6 +99,7 @@ INFO  : Stage-Stage-1: Map: 5  Reduce: 1   Cumulative CPU: 56.21 sec   HDFS Read
 ```set mapred.reduce.tasks=10 ```
 
 不建议随意设置reduce参数哈，可能调整参数更好一点 
+
 ```set hive.exec.reducers.bytes.per.reducer=1073741824 ```
 
 * 控制map和rduce数的说明
