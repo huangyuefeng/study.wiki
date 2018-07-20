@@ -1,5 +1,7 @@
 # 为MAC更换Brew的数据源
 
+[src_url](https://github.com/huangyuefeng/study/wiki/MacBrew)
+
 在Linux上我们有yum工具，可以自动安装软件。
 在MAC上，对应的有Brew工具，可惜该工具的美国安装源，
 不仅速度慢，有时候还不稳定。
