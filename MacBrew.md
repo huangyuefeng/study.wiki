@@ -43,7 +43,14 @@ git remote set-url origin https://github.com/Homebrew/homebrew-core.git
 
 * 注释掉bash配置文件里的有关Homebrew Bottles即可恢复官方源。 重启bash或让bash重读配置文件。
 
+```
+vi ~/.bash_profile
+### edit ###
+source ~/.bash_profile
+```
 
 * refer 
+
 https://blog.csdn.net/tzjvon/article/details/79648825
+
 https://blog.csdn.net/weixin_40475396/article/details/78506641
