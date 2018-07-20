@@ -45,8 +45,11 @@ set mapred.max.split.size=256000000;        -- 决定每个map处理的最大的
 set mapred.min.split.size.per.node=1;         -- 节点中可以处理的最小的文件大小
 set mapred.min.split.size.per.rack=1;         -- 机架中可以处理的最小的文件大小
 方法1
+
 set mapred.reduce.tasks=10;  -- 设置reduce的数量
+
 方法2
+
 set hive.exec.reducers.bytes.per.reducer=1073741824 -- 每个reduce处理的数据量,默认1GB
 ```
 
