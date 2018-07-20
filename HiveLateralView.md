@@ -1,53 +1,61 @@
-# Hive技术explode求解救
+# Hive技术LateralView横空出世解救explode
 
-[src_url]()
+[src_url](https://github.com/huangyuefeng/study/wiki/HiveLateralView)
 
-* explode怎么用
+* UDTF的conjunction
 
-笔者用explode，一种特定的UDTF来举例子，有个文件，里面2列用\t分割，game_id和user_ids。
-user_ids用`[[[`分隔。这个数据很常见，意思是两个用户winning1ren和13810537508一起玩了把game66。
+需求场景来自
+[Hive技术explode求解救](https://github.com/huangyuefeng/study/wiki/HiveExplode)
 
-```
-hive> select * from login_game_log ;
+Lateral view 其实就是用来和像类似explode这种UDTF函数联用的。lateral view 会将UDTF生成的结果放到一个虚拟表中，然后这个虚拟表会和输入行即每个game_id进行join 来达到连接UDTF外的select字段的目的。
 
-OK
-game66       winning1ren[[[13810537508
-game101       15358083654[[[ab33787873[[[zjy18052480603[[[shlg1881826[[[lxqab110
-game101       hu330602003[[[hu330602004[[[hu330602005[[[15967506560
-```
-
-当我们想对hive表中某一列进行split之后，想对其转换成1 to N的模式，即一行转多列。下面语句可以实现这个功能：
+* Lateral View Syntax
 
 ```
-select explode(split(user_ids,'\\[\\[\\[')) as user_id   from login_game_log  where dt='2018-08-18' 
+lateralView: LATERAL VIEW udtf(expression) tableAlias AS columnAlias (',' columnAlias)*
+fromClause: FROM baseTable (lateralView)*
 ```
 
-* explode求解救
+可以看出，可以在2个地方用Lateral view：
+1. 在udtf前面用，比如explode前面
 
-一个很常见的需求，我们希望处理后的数据如下，
+2. 在from baseTable后面用
 
-```
-game101       hu330602003
-game101       hu330602004
-game101       hu330602005
-game101       15967506560
-game101       15358083654
-game101       ab33787873
-game101       zjy18052480603
-game101       shlg1881826
-game101       lxqab110
-game66       winning1ren
-game66       13810537508
-```
+* 单个Lateral View
 
-问题就来了，hive不允许我们在UDTF函数之外，再添加其它select字段，比如game_id。
-如下，我们想将登录某个游戏的用户id放在一个字段user_ids里，对每一行数据用UDTF后输出多行。
+我们先解决上一节的问题，这种叫单个Lateral View。
 
 ```
-select game_id, explode(split(user_ids,'\\[\\[\\[')) as user_id   from login_game_log  where dt='2014-05-15' 
-FAILED: Error in semantic analysis: UDTF's are not supported outside the SELECT clause, nor nested in expressions。
+select game_id, user_id  
+from test_lateral_view_shengli lateral view explode(split(userl_ids,'\\[\\[\\[')) snTable as user_id ;
 ```
 
-怎么解决这个问题，请看下一篇
+* 多个Lateral View
 
-[Hive技术LateralView横空出世解救explode]()
+From语句后可以跟多个Lateral View。
+
+如下输入数据，
+
+Array<int> col1 | Array<string> col2
+--|--
+[1, 2] |[a", "b", "c"]
+[3, 4] | [d", "e", "f"]
+
+ETL目标：
+想同时把第一列和第二列拆开，类似做笛卡尔乘积。
+
+int myCol1 | string myCol2
+--|--
+1 | "a"
+1 | "b"
+1 | "c"
+2 | "a"
+2 | "b"
+2 | "c"
+3 | "d"
+3 | "e"
+3 | "f"
+4 | "d"
+4 | "e"
+4 | "f"
+
