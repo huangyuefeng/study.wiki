@@ -8,7 +8,7 @@ Welcome to the study wiki!
 
 * [Hive技术explode和LaterView之一](https://github.com/huangyuefeng/study/wiki/HiveExplode)
 
-* [更多Hadoop学习内容](https://github.com/huangyuefeng/study/wiki/StudyHadoop)
+* [更多本系列内容](https://github.com/huangyuefeng/study/wiki/StudyHadoop)
 
 # 学习Python
 
