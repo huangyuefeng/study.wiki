@@ -8,13 +8,13 @@
 笔者下面示范怎么更换为中科大的安装源。
 
 * 替换brew.git:
-'''
+```
 cd "$(brew --repo)"
 git remote set-url origin https://mirrors.ustc.edu.cn/brew.git
-'''
+```
 
 替换homebrew-core.git:
-'''
+```
 cd "$(brew --repo)/Library/Taps/homebrew/homebrew-core"
 git remote set-url origin https://mirrors.ustc.edu.cn/homebrew-core.git
 
@@ -25,21 +25,21 @@ echo 'export HOMEBREW_BOTTLE_DOMAIN=https://mirrors.ustc.edu.cn/homebrew-bottles
 source ~/.bash_profile
 
 brew update
-'''
+```
 
 到此，切换完成，如果希望切换回去官方源，操作如下：
 
 * 重置brew.git:
-'''
+```
 cd "$(brew --repo)"
 git remote set-url origin https://github.com/Homebrew/brew.git
-'''
+```
 
 * 重置homebrew-core.git:
-'''
+```
 cd "$(brew --repo)/Library/Taps/homebrew/homebrew-core"
 git remote set-url origin https://github.com/Homebrew/homebrew-core.git
-'''
+```
 
 * 注释掉bash配置文件里的有关Homebrew Bottles即可恢复官方源。 重启bash或让bash重读配置文件。
 
