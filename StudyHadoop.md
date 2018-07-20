@@ -6,6 +6,6 @@
 
 * [HAR技术之三Hive上怎么用](https://github.com/huangyuefeng/study/wiki/HAR%E6%8A%80%E6%9C%AF%E4%B9%8B%E4%B8%89Hive%E4%B8%8A%E6%80%8E%E4%B9%88%E7%94%A8)
 
-* [Hive技术LateralView横空出世解救explode之一](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+LateralView)
+* [Hive技术explode求解救](https://github.com/huangyuefeng/study/wiki/HiveExplode)
 
-* [Hive技术LateralView横空出世解救explode之二](https://blog.csdn.net/oopsoom/article/details/26001307)
+* [Hive技术LateralView横空出世解救explode](https://github.com/huangyuefeng/study/wiki/HiveLateralView)
