@@ -1,11 +1,11 @@
 # Hive技术explode求解救
 
-[src_url]()
+[src_url](https://github.com/huangyuefeng/study/wiki/HiveExplode)
 
 * explode怎么用
 
 笔者用explode，一种特定的UDTF来举例子，有个文件，里面2列用\t分割，game_id和user_ids。
-user_ids用`[[[`分隔。这个数据很常见，意思是两个用户winning1ren和13810537508一起玩了把game66。
+user_ids用`[[[`分隔。这个数据很好理解，意思是两个用户winning1ren和13810537508一起玩了把game66。
 
 ```
 hive> select * from login_game_log ;
@@ -19,7 +19,8 @@ game101       hu330602003[[[hu330602004[[[hu330602005[[[15967506560
 当我们想对hive表中某一列进行split之后，想对其转换成1 to N的模式，即一行转多列。下面语句可以实现这个功能：
 
 ```
-select explode(split(user_ids,'\\[\\[\\[')) as user_id   from login_game_log  where dt='2018-08-18' 
+select explode(split(user_ids,'\\[\\[\\[')) as user_id   from login_game_log  
+where dt='2018-08-18' 
 ```
 
 * explode求解救
@@ -48,6 +49,6 @@ select game_id, explode(split(user_ids,'\\[\\[\\[')) as user_id   from login_ga
 FAILED: Error in semantic analysis: UDTF's are not supported outside the SELECT clause, nor nested in expressions。
 ```
 
-怎么解决这个问题，请看下一篇
+这个功能叫做UDTF的conjunction，怎么解决这个问题，请看下一篇
 
-[Hive技术LateralView横空出世解救explode]()
+[Hive技术LateralView横空出世解救explode](https://github.com/huangyuefeng/study/wiki/HiveLateralView)
