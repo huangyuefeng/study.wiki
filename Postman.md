@@ -28,7 +28,9 @@ https://www.getpostman.com/apps
 
 200应答真美丽。
 
-来一个附加题，用Flume搭建一个HTTP-SOURCE的Agent，并且配置一个FILE-SINK的。
+* 来个题目
+
+附加题，用Flume搭建一个HTTP-SOURCE的Agent，并且配置一个FILE-SINK的。
 实现这样的逻辑，把HTTP收到的请求数据，原封不动写入到FILE里。
 
 这时候，我们再用Postman发送一个POST给Flume，
