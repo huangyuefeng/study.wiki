@@ -73,10 +73,12 @@ Python送走了BDFL，应该从帝制变成元老院制，预计会减慢开发�
 
 * 蝴蝶效应
 
-Guido的推特是gvanrossum，有个JBD的迷妹上去说了句，Your work will be remembered forever.
+Guido的推特是gvanrossum，有个叫JBD的迷妹上去说了句，Your work will be remembered forever.
 
 蟒爹回了一句，I'm not dead yet!
 
-哈哈，蟒爹就是这样的人，牛逼的人，想做什么就做什么。
+牛人，想做什么就做什么。一般人呢,能做什么就做什么.
+
+哈哈，蟒爹毫无疑问,是前一种人.
 
 大家还是不要去骚扰蟒爹的清净啦。

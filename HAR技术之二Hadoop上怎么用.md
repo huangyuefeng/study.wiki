@@ -1,3 +1,7 @@
+# HAR技术之二Hadoop上怎么用
+
+[src_url](https://github.com/huangyuefeng/study/wiki/HAR%E6%8A%80%E6%9C%AF%E4%B9%8B%E4%BA%8CHadoop%E4%B8%8A%E6%80%8E%E4%B9%88%E7%94%A8)
+
 虽说hive和hadoop上的har是同样的技术，用起来还是有些不同哦。
 相对来说，Hadoop上使用较为简单。
 
@@ -52,7 +56,7 @@ HAR自身属于文件系统层，使用HAR开头的的URI，支持所有的fs sh
 
 [refer](http://hadoop.apache.org/docs/current/hadoop-archives/HadoopArchives.html)
 
-记录笔者遇到的糟心问题，因为集群配置了多个namenode，所以用域名mm-idc来指向namenode集群。
+记录笔者遇到的糟心问题，因为集群配置了namenode集群，所以用域名mm-idc来指向namenode集群。
 可是，在`har://scheme-hostname:port/archivepath/fileinarchive`里，把mm错误认为是scheme了。
 
 报错，

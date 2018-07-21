@@ -1,4 +1,6 @@
-可以直接访问 [文章链接](https://github.com/huangyuefeng/study/wiki/Hadoop系列技术相关资料推荐)，查看该文。
+# Hadoop系列技术相关资料推荐
+
+[src_url](https://github.com/huangyuefeng/study/wiki/Hadoop系列技术相关资料推荐).
 
 这里提到的Hadoop系列技术，主要指的是Flume，Kafka、Hive和HBase、HDFS和Yarn。
 在笔者看来，Spark已经有一套相对独立的生态圈，并不在此列。

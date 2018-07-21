@@ -1,3 +1,8 @@
+# HAR技术之一小文件问题
+
+[src_url](https://github.com/huangyuefeng/study/wiki/HAR%E6%8A%80%E6%9C%AF%E4%B9%8B%E4%B8%80%E5%B0%8F%E6%96%87%E4%BB%B6%E9%97%AE%E9%A2%98)
+
+
 Hadoop Archives和Hive Archives都可以简写为HAR。
 两者其实本质是一样的。正如Hive是基于Hadoop的，所以用同样的存档技术，就不奇怪了。
 

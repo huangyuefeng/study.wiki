@@ -1,3 +1,8 @@
+# 学习Python入门
+
+[src_url](https://github.com/huangyuefeng/study/wiki/StudyPython之一)
+
+
 建议直接使用带Python2.7的CentOS虚拟机。网盘上会提供。
 
 下面文章只提供了关键点，在部分环境里还有问题。
