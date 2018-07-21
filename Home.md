@@ -17,7 +17,7 @@ Welcome to the study wiki!
 # 学习Tool
 
 * [Postman是网络时代的好邮差](https://github.com/huangyuefeng/study/wiki/Postman)
-* [更换Brew数据源飞一样的速度](https://github.com/huangyuefeng/study/wiki/MacBrew)
+* [更换Brew数据源 享受飞一样的速度](https://github.com/huangyuefeng/study/wiki/MacBrew)
 
 # 代码说话
 
