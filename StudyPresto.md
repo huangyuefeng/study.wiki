@@ -6,7 +6,7 @@
 
 database => schema
 
-```SQL
+```sql
 show schemas
 ```
 
@@ -41,10 +41,6 @@ public class PrestoJdbcClient {
 
 ```
 
-如上
-```
-
-```
 
 但是执行代码会出现如下错误.
 
@@ -54,7 +50,7 @@ Exception in thread "main" java.sql.SQLException: No suitable driver found for j
 
 在pom.xml文件里增加,问题解决.
 
-```
+```xml
         <dependency>
             <groupId>com.facebook.presto</groupId>
             <artifactId>presto-jdbc</artifactId>
@@ -65,7 +61,7 @@ Exception in thread "main" java.sql.SQLException: No suitable driver found for j
 * 来个题目
 请为上述代码增加如下语句的功能.
 
-```
+```sql
 use schema_name
 
 show tables
@@ -74,4 +70,12 @@ select * from table_name
 ```
 
 [refer1](https://www.tutorialspoint.com/apache_presto/apache_presto_jdbc_interface.htm)
+
 [refer2](https://blog.csdn.net/hjw199089/article/details/78858670)
+
+DriverManager类可以支持以下URL形式：
+```
+jdbc:presto://host:port
+jdbc:presto://host:port/catalog（你的分类）
+jdbc:presto://host:port/catalog（你的分类）/schema（你的schema）
+```
