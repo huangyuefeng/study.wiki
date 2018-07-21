@@ -1,4 +1,4 @@
-# 学习Presto
+# 学习Presto入门之测试Presto安装
 
 [src_url](https://github.com/huangyuefeng/study/wiki/StudyPresto)
 
@@ -6,7 +6,7 @@
 
 database => schema
 
-```
+```SQL
 show schemas
 ```
 
@@ -17,7 +17,7 @@ show schemas
 
 直接上代码吧.
 
-```
+```Java
 package org.training.hadoop.presto;
 
 import java.sql.Connection;
