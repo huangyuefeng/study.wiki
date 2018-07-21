@@ -1,7 +1,67 @@
 # 学习Presto
 
+* 当强调数据处理而不是存储的场景,schema经常用来替换database
+
 database => schema
 
 ```
 show schemas
+```
+
+下面我们用jdbc连接presto server,执行上述命令.
+作为"presto安装"之后的测试.
+
+* jdbc连接
+
+直接上代码吧.
+
+```
+package org.training.hadoop.presto;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+public class PrestoJdbcClient {
+    public static void main(String[] args) throws SQLException, ClassNotFoundException{
+        Connection connection = DriverManager.getConnection("jdbc:presto://master:8080/hive/default","zkpk",null);
+        Statement stmt = connection.createStatement();
+        ResultSet rs = stmt.executeQuery("show schemas");
+        while (rs.next()) {
+            System.out.println(rs.getString(1));
+        }
+        rs.close();
+        connection.close();
+    }
+}
+
+```
+
+但是执行代码会出现如下错误.
+
+```
+Exception in thread "main" java.sql.SQLException: No suitable driver found for jdbc:presto://master:8080/hive/default
+```
+
+在pom.xml文件里增加,问题解决.
+
+```
+        <dependency>
+            <groupId>com.facebook.presto</groupId>
+            <artifactId>presto-jdbc</artifactId>
+            <version>0.191</version>
+        </dependency>
+```
+
+* 来个题目
+请为上述代码增加如下语句的功能.
+
+```
+use schema_name
+
+show tables
+
+select * from table_name
 ```
