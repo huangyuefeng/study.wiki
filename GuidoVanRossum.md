@@ -1,5 +1,7 @@
 # Guido van Rossum，三十来年Python路，君王退位为哪般？
 
+[src_url](https://github.com/huangyuefeng/study/wiki/GuidoVanRossum)
+
 Guido van Rossum这样一个荷兰名字，相信大家并不是很熟悉，但是，他有另一个全球享誉的桂冠：Python之父。
 
 因为Python的图标是蟒蛇，所以国内圈子又称呼他为蟒爹。
