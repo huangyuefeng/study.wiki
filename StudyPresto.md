@@ -1,5 +1,7 @@
 # 学习Presto
 
+[src_url](https://github.com/huangyuefeng/study/wiki/StudyPresto)
+
 * 当强调数据处理而不是存储的场景,schema经常用来替换database
 
 database => schema
@@ -39,6 +41,11 @@ public class PrestoJdbcClient {
 
 ```
 
+如上
+```
+
+```
+
 但是执行代码会出现如下错误.
 
 ```
@@ -65,3 +72,6 @@ show tables
 
 select * from table_name
 ```
+
+[refer1](https://www.tutorialspoint.com/apache_presto/apache_presto_jdbc_interface.htm)
+[refer2](https://blog.csdn.net/hjw199089/article/details/78858670)
