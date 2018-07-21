@@ -7,7 +7,7 @@
 database => schema
 
 ```sql
-show schemas
+show schemas;
 ```
 
 下面我们用jdbc连接presto server,执行上述命令.
@@ -48,7 +48,7 @@ public class PrestoJdbcClient {
 Exception in thread "main" java.sql.SQLException: No suitable driver found for jdbc:presto://master:8080/hive/default
 ```
 
-在pom.xml文件里增加,问题解决.
+在pom.xml文件里增加presto-jdbc的lib,问题解决.
 
 ```xml
         <dependency>
@@ -62,11 +62,11 @@ Exception in thread "main" java.sql.SQLException: No suitable driver found for j
 请为上述代码增加如下语句的功能.
 
 ```sql
-use schema_name
+use schema_name;
 
-show tables
+show tables;
 
-select * from table_name
+select * from table_name;
 ```
 
 [refer1](https://www.tutorialspoint.com/apache_presto/apache_presto_jdbc_interface.htm)
