@@ -79,3 +79,25 @@ jdbc:presto://host:port
 jdbc:presto://host:port/catalog（你的分类）
 jdbc:presto://host:port/catalog（你的分类）/schema（你的schema）
 ```
+
+* 来个题目
+连接Mysql数据源,实现hive表join到mysql表.
+
+```
+connector.name=mysql
+connection-url=jdbc:mysql://master:3306
+connection-user=root
+connection-password=newpass
+```
+
+启动时,设置缺省的catalog_name.schmea_name
+
+```shell
+presto --server master:8080 --catalog mysql --schema test
+```
+
+连接时,指定要join的catalog_name.schmea_name.table_name.
+
+```sql
+select * from hive.default.tbl_default_s00 hiveTBL join test_table mysqlTBL on hiveTBL.no = mysqlTBL.id;
+```
