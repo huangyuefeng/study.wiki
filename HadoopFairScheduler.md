@@ -20,7 +20,7 @@
 
 经过这一轮分配，四个资源池获得的slot数目依次为：20、19、26和28。
 
-![FairScheduler](https://github.com/huangyuefeng/study/pic/FairScheduler.png)
+![FairScheduler](https://github.com/huangyuefeng/study/pic/FairScheduler.jpg)
 
 * 步骤2
 
