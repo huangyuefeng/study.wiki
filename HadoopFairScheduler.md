@@ -2,7 +2,7 @@
 
 [src_url](https://github.com/huangyuefeng/study/wiki/HadoopFairScheduler)
 
-*
+* 举个例子
 
 假设一个Hadoop集群中共有100有slot（为了简单，不区分Map或者Reduceslot）和四个资源池（依次为P1、P2、P3和P4），
 
