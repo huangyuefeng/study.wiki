@@ -2,6 +2,8 @@
 
 [src_url](https://github.com/huangyuefeng/study/wiki/HadoopFairScheduler)
 
+Fair Scheduler是Facebook公司提出的调度器技术。
+
 * 举个例子
 
 假设一个Hadoop集群中共有100有slot（为了简单，不区分Map或者Reduceslot）和四个资源池（依次为P1、P2、P3和P4），
@@ -69,7 +71,7 @@ CapacityScheduler是Yahoo！开发的多用户调度器。它以队列为单位�
 
 默认情况下，在每个队列中，空闲资源优先分配给最早提交的作业，但也可让其支持作业优先级，
 
-这样，优先级高的作业将优先获取资源（两个作业优先级相同时，再按照提交时间优先的原则分配资源）。
+这样，优先级高的作业将优先获取资源（两个作业优先级相同时，再按照提交时间优先的原则分配资源FIFO）。
 
 需要注意的是，当前CapacityScheduler曾不支持资源抢占，现在已经支持。
 
@@ -77,8 +79,11 @@ CapacityScheduler是Yahoo！开发的多用户调度器。它以队列为单位�
 
 # 比较
 
+两者在早期区别较多，经过一段时间的发展，其实越来越像了。
+
 item | FairScheduler | CapacityScheduler
 --|--|--
+提出者 | Facebook | Yahoo!
 设计思路 | 基于最大最小公平算法将资源分配给各个资源池或用户 | 资源按比例分配给各个队列，并添加各种严格限制防止吃独食
 资源抢占 | ok | weak
 task多slot | none | ok
