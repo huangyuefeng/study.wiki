@@ -1,4 +1,4 @@
-#Hadoop的Fair Scheduler原理实例
+# Hadoop的Fair Scheduler原理实例
 
 [src_url](https://github.com/huangyuefeng/study/wiki/HadoopFairScheduler)
 
@@ -19,6 +19,8 @@
 对于资源池P1而言，由于它实际需要的资源量少于其最小资源量，因此只需将它实际需要的资源分配给它即可，如图b和图c所示。
 
 经过这一轮分配，四个资源池获得的slot数目依次为：20、19、26和28。
+
+![FairScheduler](https://github.com/huangyuefeng/study/pic/FairScheduler.png)
 
 * 步骤2
 
