@@ -80,6 +80,7 @@ CapacityScheduler是Yahoo！开发的多用户调度器。它以队列为单位�
 # 比较
 
 两者在早期区别较多，经过一段时间的发展，其实越来越像了。
+下面介绍比较下：
 
 item | FairScheduler | CapacityScheduler
 --|--|--
