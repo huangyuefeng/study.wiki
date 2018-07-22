@@ -75,7 +75,7 @@ CapacityScheduler是Yahoo！开发的多用户调度器。它以队列为单位�
 
 也就是说，如果优先级高的作业提交时间晚于优先级低的作业，则高优先级作业需等待低优先级作业释放资源。
 
-* 比较
+# 比较
 
 item | FairScheduler | CapacityScheduler
 --|--|--
