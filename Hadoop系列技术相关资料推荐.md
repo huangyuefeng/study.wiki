@@ -40,5 +40,5 @@ Enjoy it ~
 
 系列文章第二篇，介绍下Hive的学习资料。
 
-[Hive学习资料](https://github.com/huangyuefeng/study/wiki/HiveRefer.md)
+[Hive学习资料](https://github.com/huangyuefeng/study/wiki/HiveRefer)
 
