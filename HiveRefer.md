@@ -5,6 +5,7 @@ Hive的学习材料还是少，也就一书一文档，
 参考书籍：《Hive编程指南》
 
 Hive--官方参考文档：
+
 1.用户手册
 
 https://cwiki.apache.org/confluence/display/Hive/Home#Home-UserDocumentation
@@ -31,12 +32,15 @@ https://cwiki.apache.org/confluence/display/Hive/Skewed+Join+Optimization
 4.DDL操作：
 
 https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DDL
+
 5.DML操作：
 
 https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DML
+
 6.数据查询
 
 https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Select
+
 7.函数清单
 
 https://cwiki.apache.org/confluence/display/Hive/LanguageManual+UDF
