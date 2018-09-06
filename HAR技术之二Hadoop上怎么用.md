@@ -68,4 +68,6 @@ HAR自身属于文件系统层，使用HAR开头的的URI，支持所有的fs sh
 2018年09月06日补充，
 当然，也可以指定HAR的大小(使用-Dhar.block.size)。
 
+相关编程接口，有[HarFileSystem类](http://hadoop.apache.org/docs/r2.8.0/hadoop-project-dist/hadoop-common/api/org/apache/hadoop/fs/HarFileSystem.html)
+
 那么Hive上的用法呢。[HAR技术之三Hive上怎么用](https://github.com/huangyuefeng/study/wiki/HAR技术之三Hive上怎么用)
