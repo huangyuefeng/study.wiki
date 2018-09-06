@@ -10,6 +10,6 @@ WIN版本
 
 1.    扩展硬盘（虚拟机关机状态）
 
-[!001](https://github.com/huangyuefeng/study/blob/master/pic/VmwareConfV/image001.jpg)
+![001](https://github.com/huangyuefeng/study/blob/master/pic/VmwareConfV/image001.jpg)
 
 [refer](https://blog.csdn.net/it_superman/article/details/14497333)
