@@ -65,4 +65,7 @@ HAR自身属于文件系统层，使用HAR开头的的URI，支持所有的fs sh
 怎么办？很简单，显式填写scheme为hdfs即可。如
 `har://hdfs-mm-idc/archivepath/fileinarchive`
 
+2018年09月06日补充，
+当然，也可以指定HAR的大小(使用-Dhar.block.size)。
+
 那么Hive上的用法呢。[HAR技术之三Hive上怎么用](https://github.com/huangyuefeng/study/wiki/HAR技术之三Hive上怎么用)

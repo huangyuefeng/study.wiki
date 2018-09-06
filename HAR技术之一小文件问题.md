@@ -23,3 +23,5 @@ Hive小文件产生的原因
 Hadoop的归档文件格式也是解决小文件问题的方式之一。而且Hive提供了原生支持，
 请留意下一篇
 [Hadoop怎么用HAR](https://github.com/huangyuefeng/study/wiki/HAR%E6%8A%80%E6%9C%AF%E4%B9%8B%E4%BA%8CHadoop%E4%B8%8A%E6%80%8E%E4%B9%88%E7%94%A8)
+
+为了聚焦，本系列文章只涉及HAR技术，其他参考文章，可以看[HDFS小文件主流解决方案](http://dongxicheng.org/mapreduce/hdfs-small-files-solution/)
