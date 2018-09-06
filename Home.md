@@ -18,6 +18,7 @@ Welcome to the study wiki!
 
 * [Postman是网络时代的好邮差](https://github.com/huangyuefeng/study/wiki/Postman)
 * [更换Brew数据源 享受飞一样的速度](https://github.com/huangyuefeng/study/wiki/MacBrew)
+* [虚拟机的天地](https://github.com/huangyuefeng/study/wiki/VMWare)
 
 # 代码说话
 
