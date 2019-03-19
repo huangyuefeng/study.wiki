@@ -38,6 +38,14 @@ Fair Scheduler是Facebook公司提出的调度器技术。
 
 以P4为例，假设P4中有三个作业，优先级依次为VERY_HIGH,NORMAL和NORMAL，则它们可能获得的slot数目依次为：
 
+4/(4+1+1)*30=20
+
+1/(4+1+1)*30=5
+
+1/(4+1+1)*30=5
+
+ps:VERY_HIGH=4,HIGH=2,NORMAL=1
+
 这三个值即为对应作业的公平共享量。
 
 * 注意
